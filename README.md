@@ -13,19 +13,21 @@ Entry for the make.fun bounty
 `main.ts` writes a single committed price call — one line on where Bitcoin
 goes next — to `/output/entry.txt`.
 
-> Fear & Greed reads 9, $3.7B got liquidated, and the sellers are out of sellers — Bitcoin takes back $46,000 by Monday.
+> Bitcoin is sitting on its $42,258 low, down 18% in a day, and the market only capitulates once — Bitcoin takes back $45,000 by Monday.
 
 ## Why this call
 
-- It commits to one direction, one level and one timeframe: up, $46,000, by
+- It commits to one direction, one level and one timeframe: up, $45,000, by
   Monday — checkable against the market, no hedging in both directions.
-- It is grounded in the morning of 2026-12-05: Bitcoin around $44,300 after
-  falling ~15% in a day and ~26% in a week, an intraday low of $41,541, $3.7B
-  of liquidations in the cascade, and a Fear & Greed reading of 9.
-- The read behind it is the flush: the crash was forced selling, and forced
-  sellers, once liquidated, are out of sellers — so the next move is a bounce
-  back through $46,000, a modest ~4% reclaim, not a fantasy number.
-- 118 characters, inside the 1–160 gate.
+- It is grounded in the evening of 2026-12-05: Bitcoin at $42,418, sitting
+  on its 24h low of $42,258, down 18.4% in a day and 26.9% in a week, and a
+  Fear & Greed reading of 9 (Extreme Fear).
+- The read behind it is capitulation: the market only capitulates once, and
+  the sellers are done — so the next move is a bounce back through $45,000,
+  a ~6% reclaim from the lower base, not a fantasy number. Round 1 called
+  $46,000 from ~$44,300 and ranked 986 of 2,090; re-anchoring to $45,000
+  from $42,418 is the more believable call.
+- 134 characters, inside the 1–160 gate.
 
 ## Run
 
