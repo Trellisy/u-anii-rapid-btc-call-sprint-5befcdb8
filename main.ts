@@ -8,8 +8,9 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // The call: the forced sellers are flushed, so the next move is a bounce
 // back through $46,000 by Monday — direction, level and timeframe in one
 // sentence, checkable against the market.
-const call =
+// Gate: /output/entry.txt must be 1–160 chars; this line is 118 chars.
+const ENTRY_LINE =
   "Fear & Greed reads 9, $3.7B got liquidated, and the sellers are out of sellers — Bitcoin takes back $46,000 by Monday.";
 
 mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", call, "utf8");
+writeFileSync("/output/entry.txt", ENTRY_LINE, "utf8");
